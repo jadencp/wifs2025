@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/wifs2025/static/css/main.91f535cb.css",
+    "main.js": "/wifs2025/static/js/main.84935984.js",
+    "static/js/787.9bdb6fbe.chunk.js": "/wifs2025/static/js/787.9bdb6fbe.chunk.js",
+    "static/media/2.gif": "/wifs2025/static/media/2.49d454128c5891dab40a.gif",
+    "static/media/qr_wifs_LinkedIn_250x300.png": "/wifs2025/static/media/qr_wifs_LinkedIn_250x300.77d4b7eb9f5b9a791db9.png",
+    "index.html": "/wifs2025/index.html",
+    "main.91f535cb.css.map": "/wifs2025/static/css/main.91f535cb.css.map",
+    "main.84935984.js.map": "/wifs2025/static/js/main.84935984.js.map",
+    "787.9bdb6fbe.chunk.js.map": "/wifs2025/static/js/787.9bdb6fbe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91f535cb.css",
+    "static/js/main.84935984.js"
+  ]
+}
